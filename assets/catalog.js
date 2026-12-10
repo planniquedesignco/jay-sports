@@ -1,1 +1,440 @@
-window.catalog=[{"id": 1, "name": "Custom drinkware", "category": "Corporate Gifts", "type": "Drinkware", "image": "assets/work-1-0.webp", "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Capacity": ["To discuss", "350 ml", "500 ml", "750 ml"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/work-1-0.webp"], "description": "Explore custom drinkware for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 2, "name": "Branded tech accessories", "category": "Corporate Gifts", "type": "Technology", "image": "assets/work-1-3.webp", "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Style": ["To discuss", "Standard", "Premium", "Custom"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/work-1-3.webp"], "description": "Explore branded tech accessories for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 3, "name": "Travel tumblers", "category": "Corporate Gifts", "type": "Drinkware", "image": "assets/work-1-4.webp", "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Capacity": ["To discuss", "350 ml", "500 ml", "750 ml"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/work-1-4.webp"], "description": "Explore travel tumblers for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 4, "name": "Notebook and pen sets", "category": "Corporate Gifts", "type": "Stationery", "image": "assets/work-1-5.webp", "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Style": ["To discuss", "Standard", "Premium", "Custom"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/work-1-5.webp"], "description": "Explore notebook and pen sets for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 5, "name": "Branded mugs", "category": "Corporate Gifts", "type": "Drinkware", "image": "assets/work-1-6.webp", "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Capacity": ["To discuss", "350 ml", "500 ml", "750 ml"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/work-1-6.webp"], "description": "Explore branded mugs for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 6, "name": "Corporate notebooks", "category": "Corporate Gifts", "type": "Stationery", "image": "assets/work-2-1.webp", "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Style": ["To discuss", "Standard", "Premium", "Custom"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/work-2-1.webp"], "description": "Explore corporate notebooks for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 7, "name": "Custom pen sets", "category": "Corporate Gifts", "type": "Stationery", "image": "assets/work-2-2.webp", "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Style": ["To discuss", "Standard", "Premium", "Custom"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/work-2-2.webp"], "description": "Explore custom pen sets for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 8, "name": "Branded lanyards", "category": "Corporate Gifts", "type": "Accessories", "image": "assets/work-2-0.webp", "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Style": ["To discuss", "Standard", "Premium", "Custom"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/work-2-0.webp"], "description": "Explore branded lanyards for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 9, "name": "Recognition trophies", "category": "Awards", "type": "Trophies", "image": "assets/work-1-1.webp", "options": {"Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"], "Size": ["To discuss", "Small", "Medium", "Large", "Custom"], "Branding": ["To discuss", "Engraving", "Logo printing"]}, "images": ["assets/work-1-1.webp"], "description": "Explore recognition trophies for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 10, "name": "Service recognition awards", "category": "Awards", "type": "Awards", "image": "assets/work-1-2.webp", "options": {"Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"], "Size": ["To discuss", "Small", "Medium", "Large", "Custom"], "Branding": ["To discuss", "Engraving", "Logo printing"]}, "images": ["assets/work-1-2.webp"], "description": "Explore service recognition awards for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 11, "name": "Recognition plaques", "category": "Awards", "type": "Plaques", "image": "assets/work-2-3.webp", "options": {"Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"], "Size": ["To discuss", "Small", "Medium", "Large", "Custom"], "Branding": ["To discuss", "Engraving", "Logo printing"]}, "images": ["assets/work-2-3.webp"], "description": "Explore recognition plaques for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 12, "name": "Crystal awards", "category": "Awards", "type": "Awards", "image": "assets/work-2-6.webp", "options": {"Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"], "Size": ["To discuss", "Small", "Medium", "Large", "Custom"], "Branding": ["To discuss", "Engraving", "Logo printing"]}, "images": ["assets/work-2-6.webp"], "description": "Explore crystal awards for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 13, "name": "Branded apparel", "category": "Apparel", "type": "Corporate apparel", "image": "assets/work-2-4.webp", "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/work-2-4.webp"], "description": "Explore branded apparel for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 14, "category": "Corporate Gifts", "type": "Technology", "name": "Power banks", "image": "assets/products/product-14.webp", "concept": true, "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Style": ["To discuss", "Standard", "Premium", "Custom"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/products/product-14.webp"], "description": "Explore power banks for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 15, "category": "Corporate Gifts", "type": "Bags", "name": "Custom tote bags", "image": "assets/products/product-15.webp", "concept": true, "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Style": ["To discuss", "Standard", "Premium", "Custom"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/products/product-15.webp"], "description": "Explore custom tote bags for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 16, "category": "Awards", "type": "Trophies", "name": "Gold star trophies", "image": "assets/products/product-16.webp", "concept": true, "options": {"Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"], "Size": ["To discuss", "Small", "Medium", "Large", "Custom"], "Branding": ["To discuss", "Engraving", "Logo printing"]}, "images": ["assets/products/product-16.webp"], "description": "Explore gold star trophies for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 17, "category": "Awards", "type": "Awards", "name": "Acrylic awards", "image": "assets/products/product-17.webp", "concept": true, "options": {"Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"], "Size": ["To discuss", "Small", "Medium", "Large", "Custom"], "Branding": ["To discuss", "Engraving", "Logo printing"]}, "images": ["assets/products/product-17.webp"], "description": "Explore acrylic awards for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 18, "category": "Awards", "type": "Plaques", "name": "Wooden plaques", "image": "assets/products/product-18.webp", "concept": true, "options": {"Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"], "Size": ["To discuss", "Small", "Medium", "Large", "Custom"], "Branding": ["To discuss", "Engraving", "Logo printing"]}, "images": ["assets/products/product-18.webp"], "description": "Explore wooden plaques for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 19, "category": "Awards", "type": "Awards", "name": "Glass awards", "image": "assets/products/product-19.webp", "concept": true, "options": {"Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"], "Size": ["To discuss", "Small", "Medium", "Large", "Custom"], "Branding": ["To discuss", "Engraving", "Logo printing"]}, "images": ["assets/products/product-19.webp"], "description": "Explore glass awards for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 20, "category": "Awards", "type": "Medals", "name": "Custom medals", "image": "assets/products/product-20.webp", "concept": true, "options": {"Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"], "Size": ["To discuss", "Small", "Medium", "Large", "Custom"], "Branding": ["To discuss", "Engraving", "Logo printing"]}, "images": ["assets/products/product-20.webp"], "description": "Explore custom medals for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 21, "category": "Awards", "type": "Trophies", "name": "Sports trophies", "image": "assets/products/product-21.webp", "concept": true, "options": {"Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"], "Size": ["To discuss", "Small", "Medium", "Large", "Custom"], "Branding": ["To discuss", "Engraving", "Logo printing"]}, "images": ["assets/products/product-21.webp"], "description": "Explore sports trophies for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 22, "category": "Apparel", "type": "Shirts", "name": "Corporate polo shirts", "image": "assets/products/product-22.webp", "concept": true, "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/products/product-22.webp"], "description": "Explore corporate polo shirts for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 23, "category": "Apparel", "type": "Shirts", "name": "Round-neck T-shirts", "image": "assets/products/product-23.webp", "concept": true, "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/products/product-23.webp"], "description": "Explore round-neck t-shirts for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 24, "category": "Apparel", "type": "Shirts", "name": "Dri-fit shirts", "image": "assets/products/product-24.webp", "concept": true, "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/products/product-24.webp"], "description": "Explore dri-fit shirts for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 25, "category": "Apparel", "type": "Uniforms", "name": "Corporate uniforms", "image": "assets/products/product-25.webp", "concept": true, "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/products/product-25.webp"], "description": "Explore corporate uniforms for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 26, "category": "Apparel", "type": "Shirts", "name": "Sports jerseys", "image": "assets/products/product-26.webp", "concept": true, "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/products/product-26.webp"], "description": "Explore sports jerseys for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 27, "category": "Apparel", "type": "Outerwear", "name": "Windbreakers", "image": "assets/products/product-27.webp", "concept": true, "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/products/product-27.webp"], "description": "Explore windbreakers for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 28, "category": "Apparel", "type": "Outerwear", "name": "Hoodies", "image": "assets/products/product-28.webp", "concept": true, "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/products/product-28.webp"], "description": "Explore hoodies for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 29, "category": "Apparel", "type": "Headwear", "name": "Custom caps", "image": "assets/products/product-29.webp", "concept": true, "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/products/product-29.webp"], "description": "Explore custom caps for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}, {"id": 30, "category": "Apparel", "type": "Outerwear", "name": "Corporate jackets", "image": "assets/products/product-30.webp", "concept": true, "options": {"Colour": ["To discuss", "Black", "Navy", "White", "Custom"], "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"], "Branding": ["To discuss", "Logo printing", "No branding"]}, "images": ["assets/products/product-30.webp"], "description": "Explore corporate jackets for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."}];
+
+window.catalog = [
+  {
+    "id": 1,
+    "name": "Custom drinkware",
+    "category": "Corporate Gifts",
+    "type": "Drinkware",
+    "image": "assets/work-1-0.webp",
+    "images": ["assets/work-1-0.webp"],
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Capacity": ["To discuss", "350 ml", "500 ml", "750 ml"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore custom drinkware for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 2,
+    "name": "Branded tech accessories",
+    "category": "Corporate Gifts",
+    "type": "Technology",
+    "image": "assets/work-1-3.webp",
+    "images": ["assets/work-1-3.webp"],
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Style": ["To discuss", "Standard", "Premium", "Custom"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore branded tech accessories for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 3,
+    "name": "Travel tumblers",
+    "category": "Corporate Gifts",
+    "type": "Drinkware",
+    "image": "assets/work-1-4.webp",
+    "images": ["assets/work-1-4.webp"],
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Capacity": ["To discuss", "350 ml", "500 ml", "750 ml"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore travel tumblers for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 4,
+    "name": "Notebook and pen sets",
+    "category": "Corporate Gifts",
+    "type": "Stationery",
+    "image": "assets/work-1-5.webp",
+    "images": ["assets/work-1-5.webp"],
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Style": ["To discuss", "Standard", "Premium", "Custom"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore notebook and pen sets for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 5,
+    "name": "Branded mugs",
+    "category": "Corporate Gifts",
+    "type": "Drinkware",
+    "image": "assets/work-1-6.webp",
+    "images": ["assets/work-1-6.webp"],
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Capacity": ["To discuss", "350 ml", "500 ml", "750 ml"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore branded mugs for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 6,
+    "name": "Corporate notebooks",
+    "category": "Corporate Gifts",
+    "type": "Stationery",
+    "image": "assets/work-2-1.webp",
+    "images": ["assets/work-2-1.webp"],
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Style": ["To discuss", "Standard", "Premium", "Custom"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore corporate notebooks for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 7,
+    "name": "Custom pen sets",
+    "category": "Corporate Gifts",
+    "type": "Stationery",
+    "image": "assets/products/custom-pen-sets.webp",
+    "images": ["assets/products/custom-pen-sets.webp"],
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Style": ["To discuss", "Standard", "Premium", "Custom"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore custom pen sets for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 8,
+    "name": "Branded lanyards",
+    "category": "Corporate Gifts",
+    "type": "Accessories",
+    "image": "assets/products/branded-lanyards.webp",
+    "images": ["assets/products/branded-lanyards.webp"],
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Style": ["To discuss", "Standard", "Premium", "Custom"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore branded lanyards for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 9,
+    "name": "Recognition trophies",
+    "category": "Awards",
+    "type": "Trophies",
+    "image": "assets/work-1-1.webp",
+    "images": ["assets/work-1-1.webp"],
+    "options": {
+      "Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"],
+      "Size": ["To discuss", "Small", "Medium", "Large", "Custom"],
+      "Branding": ["To discuss", "Engraving", "Logo printing"]
+    },
+    "description": "Explore recognition trophies for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 10,
+    "name": "Service recognition awards",
+    "category": "Awards",
+    "type": "Awards",
+    "image": "assets/work-1-2.webp",
+    "images": ["assets/work-1-2.webp"],
+    "options": {
+      "Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"],
+      "Size": ["To discuss", "Small", "Medium", "Large", "Custom"],
+      "Branding": ["To discuss", "Engraving", "Logo printing"]
+    },
+    "description": "Explore service recognition awards for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 11,
+    "name": "Recognition plaques",
+    "category": "Awards",
+    "type": "Plaques",
+    "image": "assets/work-2-3.webp",
+    "images": ["assets/work-2-3.webp"],
+    "options": {
+      "Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"],
+      "Size": ["To discuss", "Small", "Medium", "Large", "Custom"],
+      "Branding": ["To discuss", "Engraving", "Logo printing"]
+    },
+    "description": "Explore recognition plaques for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 12,
+    "name": "Crystal awards",
+    "category": "Awards",
+    "type": "Awards",
+    "image": "assets/work-2-6.webp",
+    "images": ["assets/work-2-6.webp"],
+    "options": {
+      "Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"],
+      "Size": ["To discuss", "Small", "Medium", "Large", "Custom"],
+      "Branding": ["To discuss", "Engraving", "Logo printing"]
+    },
+    "description": "Explore crystal awards for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 13,
+    "name": "Branded apparel",
+    "category": "Apparel",
+    "type": "Corporate apparel",
+    "image": "assets/work-2-4.webp",
+    "images": ["assets/work-2-4.webp"],
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore branded apparel for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 14,
+    "name": "Power banks",
+    "category": "Corporate Gifts",
+    "type": "Technology",
+    "image": "assets/products/power-banks.webp",
+    "images": ["assets/products/power-banks.webp"],
+    "concept": true,
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Style": ["To discuss", "Standard", "Premium", "Custom"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore power banks for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 15,
+    "name": "Custom tote bags",
+    "category": "Corporate Gifts",
+    "type": "Bags",
+    "image": "assets/products/custom-tote-bags.webp",
+    "images": ["assets/products/custom-tote-bags.webp"],
+    "concept": true,
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Style": ["To discuss", "Standard", "Premium", "Custom"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore custom tote bags for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 16,
+    "name": "Gold star trophies",
+    "category": "Awards",
+    "type": "Trophies",
+    "image": "assets/products/product-16.webp",
+    "images": ["assets/products/product-16.webp"],
+    "concept": true,
+    "options": {
+      "Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"],
+      "Size": ["To discuss", "Small", "Medium", "Large", "Custom"],
+      "Branding": ["To discuss", "Engraving", "Logo printing"]
+    },
+    "description": "Explore gold star trophies for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 17,
+    "name": "Acrylic awards",
+    "category": "Awards",
+    "type": "Awards",
+    "image": "assets/products/product-17.webp",
+    "images": ["assets/products/product-17.webp"],
+    "concept": true,
+    "options": {
+      "Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"],
+      "Size": ["To discuss", "Small", "Medium", "Large", "Custom"],
+      "Branding": ["To discuss", "Engraving", "Logo printing"]
+    },
+    "description": "Explore acrylic awards for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 18,
+    "name": "Wooden plaques",
+    "category": "Awards",
+    "type": "Plaques",
+    "image": "assets/products/product-18.webp",
+    "images": ["assets/products/product-18.webp"],
+    "concept": true,
+    "options": {
+      "Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"],
+      "Size": ["To discuss", "Small", "Medium", "Large", "Custom"],
+      "Branding": ["To discuss", "Engraving", "Logo printing"]
+    },
+    "description": "Explore wooden plaques for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 19,
+    "name": "Glass awards",
+    "category": "Awards",
+    "type": "Awards",
+    "image": "assets/products/product-19.webp",
+    "images": ["assets/products/product-19.webp"],
+    "concept": true,
+    "options": {
+      "Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"],
+      "Size": ["To discuss", "Small", "Medium", "Large", "Custom"],
+      "Branding": ["To discuss", "Engraving", "Logo printing"]
+    },
+    "description": "Explore glass awards for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 20,
+    "name": "Custom medals",
+    "category": "Awards",
+    "type": "Medals",
+    "image": "assets/products/product-20.webp",
+    "images": ["assets/products/product-20.webp"],
+    "concept": true,
+    "options": {
+      "Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"],
+      "Size": ["To discuss", "Small", "Medium", "Large", "Custom"],
+      "Branding": ["To discuss", "Engraving", "Logo printing"]
+    },
+    "description": "Explore custom medals for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 21,
+    "name": "Sports trophies",
+    "category": "Awards",
+    "type": "Trophies",
+    "image": "assets/products/product-21.webp",
+    "images": ["assets/products/product-21.webp"],
+    "concept": true,
+    "options": {
+      "Finish": ["To discuss", "Clear", "Gold", "Silver", "Custom"],
+      "Size": ["To discuss", "Small", "Medium", "Large", "Custom"],
+      "Branding": ["To discuss", "Engraving", "Logo printing"]
+    },
+    "description": "Explore sports trophies for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 22,
+    "name": "Corporate polo shirts",
+    "category": "Apparel",
+    "type": "Shirts",
+    "image": "assets/products/product-22.webp",
+    "images": ["assets/products/product-22.webp"],
+    "concept": true,
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore corporate polo shirts for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 23,
+    "name": "Round-neck T-shirts",
+    "category": "Apparel",
+    "type": "Shirts",
+    "image": "assets/products/product-23.webp",
+    "images": ["assets/products/product-23.webp"],
+    "concept": true,
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore round-neck t-shirts for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 24,
+    "name": "Dri-fit shirts",
+    "category": "Apparel",
+    "type": "Shirts",
+    "image": "assets/products/product-24.webp",
+    "images": ["assets/products/product-24.webp"],
+    "concept": true,
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore dri-fit shirts for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 25,
+    "name": "Corporate uniforms",
+    "category": "Apparel",
+    "type": "Uniforms",
+    "image": "assets/products/product-25.webp",
+    "images": ["assets/products/product-25.webp"],
+    "concept": true,
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore corporate uniforms for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 26,
+    "name": "Sports jerseys",
+    "category": "Apparel",
+    "type": "Shirts",
+    "image": "assets/products/product-26.webp",
+    "images": ["assets/products/product-26.webp"],
+    "concept": true,
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore sports jerseys for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 27,
+    "name": "Windbreakers",
+    "category": "Apparel",
+    "type": "Outerwear",
+    "image": "assets/products/product-27.webp",
+    "images": ["assets/products/product-27.webp"],
+    "concept": true,
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore windbreakers for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 28,
+    "name": "Hoodies",
+    "category": "Apparel",
+    "type": "Outerwear",
+    "image": "assets/products/product-28.webp",
+    "images": ["assets/products/product-28.webp"],
+    "concept": true,
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore hoodies for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 29,
+    "name": "Custom caps",
+    "category": "Apparel",
+    "type": "Headwear",
+    "image": "assets/products/product-29.webp",
+    "images": ["assets/products/product-29.webp"],
+    "concept": true,
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore custom caps for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  },
+  {
+    "id": 30,
+    "name": "Corporate jackets",
+    "category": "Apparel",
+    "type": "Outerwear",
+    "image": "assets/products/product-30.webp",
+    "images": ["assets/products/product-30.webp"],
+    "concept": true,
+    "options": {
+      "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
+      "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"],
+      "Branding": ["To discuss", "Logo printing", "No branding"]
+    },
+    "description": "Explore corporate jackets for corporate events, recognition and branded programmes. Final materials, specifications and availability are confirmed with Jay Sports."
+  }
+];
