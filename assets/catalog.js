@@ -1,4 +1,3 @@
-
 window.catalog = [
   {
     "id": 1,
@@ -173,8 +172,8 @@ window.catalog = [
     "name": "Branded apparel",
     "category": "Apparel",
     "type": "Corporate apparel",
-    "image": "assets/work-2-4.webp",
-    "images": ["assets/work-2-4.webp"],
+    "image": "assets/products/branded-apparel.webp",
+    "images": ["assets/products/branded-apparel.webp"],
     "options": {
       "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
       "Size": ["To discuss", "XS", "S", "M", "L", "XL", "2XL", "Mixed sizes"],
@@ -307,8 +306,8 @@ window.catalog = [
     "name": "Corporate polo shirts",
     "category": "Apparel",
     "type": "Shirts",
-    "image": "assets/products/product-22.webp",
-    "images": ["assets/products/product-22.webp"],
+    "image": "assets/products/corporate-polo-shirts.webp",
+    "images": ["assets/products/corporate-polo-shirts.webp"],
     "concept": true,
     "options": {
       "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
@@ -322,8 +321,8 @@ window.catalog = [
     "name": "Round-neck T-shirts",
     "category": "Apparel",
     "type": "Shirts",
-    "image": "assets/products/product-23.webp",
-    "images": ["assets/products/product-23.webp"],
+    "image": "assets/products/round-neck-t-shirts.webp",
+    "images": ["assets/products/round-neck-t-shirts.webp"],
     "concept": true,
     "options": {
       "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
@@ -337,8 +336,8 @@ window.catalog = [
     "name": "Dri-fit shirts",
     "category": "Apparel",
     "type": "Shirts",
-    "image": "assets/products/product-24.webp",
-    "images": ["assets/products/product-24.webp"],
+    "image": "assets/products/dri-fit-shirts.webp",
+    "images": ["assets/products/dri-fit-shirts.webp"],
     "concept": true,
     "options": {
       "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
@@ -352,8 +351,8 @@ window.catalog = [
     "name": "Corporate uniforms",
     "category": "Apparel",
     "type": "Uniforms",
-    "image": "assets/products/product-25.webp",
-    "images": ["assets/products/product-25.webp"],
+    "image": "assets/products/corporate-uniforms.webp",
+    "images": ["assets/products/corporate-uniforms.webp"],
     "concept": true,
     "options": {
       "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
@@ -367,8 +366,8 @@ window.catalog = [
     "name": "Sports jerseys",
     "category": "Apparel",
     "type": "Shirts",
-    "image": "assets/products/product-26.webp",
-    "images": ["assets/products/product-26.webp"],
+    "image": "assets/products/sports-jerseys.webp",
+    "images": ["assets/products/sports-jerseys.webp"],
     "concept": true,
     "options": {
       "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
@@ -382,8 +381,8 @@ window.catalog = [
     "name": "Windbreakers",
     "category": "Apparel",
     "type": "Outerwear",
-    "image": "assets/products/product-27.webp",
-    "images": ["assets/products/product-27.webp"],
+    "image": "assets/products/windbreakers.webp",
+    "images": ["assets/products/windbreakers.webp"],
     "concept": true,
     "options": {
       "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
@@ -397,8 +396,8 @@ window.catalog = [
     "name": "Hoodies",
     "category": "Apparel",
     "type": "Outerwear",
-    "image": "assets/products/product-28.webp",
-    "images": ["assets/products/product-28.webp"],
+    "image": "assets/products/hoodies.webp",
+    "images": ["assets/products/hoodies.webp"],
     "concept": true,
     "options": {
       "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
@@ -412,8 +411,8 @@ window.catalog = [
     "name": "Custom caps",
     "category": "Apparel",
     "type": "Headwear",
-    "image": "assets/products/product-29.webp",
-    "images": ["assets/products/product-29.webp"],
+    "image": "assets/products/custom-caps.webp",
+    "images": ["assets/products/custom-caps.webp"],
     "concept": true,
     "options": {
       "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
@@ -427,8 +426,8 @@ window.catalog = [
     "name": "Corporate jackets",
     "category": "Apparel",
     "type": "Outerwear",
-    "image": "assets/products/product-30.webp",
-    "images": ["assets/products/product-30.webp"],
+    "image": "assets/products/corporate-jackets.webp",
+    "images": ["assets/products/corporate-jackets.webp"],
     "concept": true,
     "options": {
       "Colour": ["To discuss", "Black", "Navy", "White", "Custom"],
